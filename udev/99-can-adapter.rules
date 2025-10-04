@@ -1,0 +1,2 @@
+# Grant access to Geschwister Schneider CAN adapter (1d50:606f)
+SUBSYSTEM=="usb", ATTR{idVendor}=="1d50", ATTR{idProduct}=="606f", MODE="0660", GROUP="plugdev"
